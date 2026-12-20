@@ -1,0 +1,319 @@
+{
+ "name": "Mongols Horsemen into Fast Kurultai",
+ "civilization": "Mongols",
+ "author": "Boppie",
+ "source": "Boppie - from 至死方休's Mongol games on aoe4world (player 24118989), mainly the 20 Dec 2026 West Lake 2v2 he won against boppie (game 266035895); building and age times are his, villager splits are worked out from his gather rates",
+ "season": "Season 13 / Update 17.0",
+ "strategy": "Fast Castle",
+ "description": "Stable at 0:00, 6 Horsemen raid from 2:30, Silver Tree ~5:50, Feudal 7:56, Ovoo 6:45, everyone to gold, Kurultai at 9:00, Castle 9:45, 2 Barracks of paired Men-at-Arms then Keshik. Fight inside the Kurultai aura (+20% damage, units heal).",
+ "build_order": [
+  {
+   "villager_count": 6,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:00",
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 @villager@ to @sheep@. 1 builds a @stable@ by the @sheep@ with your starting 150 @wood@. Khan scouts for @sheep@ and @deer@."
+   ]
+  },
+  {
+   "villager_count": 9,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:30",
+   "resources": {
+    "food": 6,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "Stable done: its builder chops. @villager@ 7-9: 1 to @sheep@, 2 to @wood@. Horsemen nonstop. @rally@ @sheep@."
+   ]
+  },
+  {
+   "villager_count": 11,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:20",
+   "resources": {
+    "food": 8,
+    "wood": 2,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "At 100 @wood@: 1 @wood@ @villager@ builds a @ger@ by the trees. @villager@ 10-11 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 12,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:40",
+   "resources": {
+    "food": 9,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "Ger done: its builder chops. @villager@ 12 to @food@. First Horseman out - take 3 and raid their woodline."
+   ]
+  },
+  {
+   "villager_count": 13,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:00",
+   "resources": {
+    "food": 9,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 13 to @wood@."
+   ]
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:40",
+   "resources": {
+    "food": 11,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 14-15 to @food@ (@deer@ when the @sheep@ run low). Research Survival Techniques. Keep raiding - 6 Horsemen in all."
+   ]
+  },
+  {
+   "villager_count": 17,
+   "population_count": -1,
+   "age": 1,
+   "time": "4:20",
+   "resources": {
+    "food": 13,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 16-17 to @food@. @rally@ @gold@."
+   ]
+  },
+  {
+   "villager_count": 18,
+   "population_count": -1,
+   "age": 1,
+   "time": "4:40",
+   "resources": {
+    "food": 13,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "At 100 @wood@: @villager@ 18 builds a @ger@ at @gold@, then mines."
+   ]
+  },
+  {
+   "villager_count": 20,
+   "population_count": -1,
+   "age": 1,
+   "time": "5:20",
+   "resources": {
+    "food": 13,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@ger@ done: its builder mines. @villager@ 19-20 to @gold@."
+   ]
+  },
+  {
+   "villager_count": 21,
+   "population_count": -1,
+   "age": 1,
+   "time": "5:50",
+   "resources": {
+    "food": 9,
+    "wood": 4,
+    "gold": 4,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "At 400 @food@, 200 @gold@: 4 @sheep@ @villager@ build The Silver Tree landmark. @villager@ 21 to @gold@."
+   ],
+   "label": "Advancing to Feudal"
+  },
+  {
+   "villager_count": 24,
+   "population_count": -1,
+   "age": 1,
+   "time": "6:45",
+   "resources": {
+    "food": 9,
+    "wood": 4,
+    "gold": 6,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "At 150 @wood@: 1 @wood@ @villager@ builds the @ovoo@ on @stone@ (4 still on The Silver Tree). @villager@ 22 to @wood@, 23-24 to @gold@."
+   ]
+  },
+  {
+   "villager_count": 25,
+   "population_count": -1,
+   "age": 1,
+   "time": "7:15",
+   "resources": {
+    "food": 9,
+    "wood": 6,
+    "gold": 6,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@ovoo@ done: its builder chops. Research Forestry. @villager@ 25 to @wood@."
+   ]
+  },
+  {
+   "villager_count": 27,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:56",
+   "resources": {
+    "food": 9,
+    "wood": 6,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "FEUDAL: the 4 Silver Tree builders to @gold@. @villager@ 26-27 to @gold@. Save 1200 @food@, 600 @gold@ for Castle."
+   ],
+   "label": "Feudal"
+  },
+  {
+   "villager_count": 29,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:40",
+   "resources": {
+    "food": 11,
+    "wood": 6,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 28-29 to @food@. Keep the Horsemen alive - pull them home if they're chased."
+   ]
+  },
+  {
+   "villager_count": 30,
+   "population_count": -1,
+   "age": 2,
+   "time": "9:00",
+   "resources": {
+    "food": 7,
+    "wood": 6,
+    "gold": 12,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "At 1200 @food@, 600 @gold@: 5 @food@ @villager@ build the @kurultai@ landmark. @villager@ 30 to @food@."
+   ],
+   "label": "Advancing to Castle"
+  },
+  {
+   "villager_count": 32,
+   "population_count": -1,
+   "age": 3,
+   "time": "9:45",
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 12,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "CASTLE: 3 Kurultai builders to @food@, 2 build 2 @barracks@. @villager@ 31-32 to @wood@."
+   ],
+   "label": "Castle"
+  },
+  {
+   "villager_count": 34,
+   "population_count": -1,
+   "age": 3,
+   "time": "10:40",
+   "resources": {
+    "food": 11,
+    "wood": 9,
+    "gold": 12,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@barracks@ done: Men-at-Arms in pairs from both (double production with @ovoo@ @stone@). The builders build a 2nd @stable@. @villager@ 33-34: 1 @food@, 1 @wood@."
+   ]
+  },
+  {
+   "villager_count": 36,
+   "population_count": -1,
+   "age": 3,
+   "time": "11:20",
+   "resources": {
+    "food": 13,
+    "wood": 11,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "2nd @stable@ done: builders to @wood@. Research Double Broadaxe and Wheelbarrow. @villager@ 35-36 to @food@."
+   ]
+  },
+  {
+   "villager_count": 38,
+   "population_count": -1,
+   "age": 3,
+   "time": "12:00",
+   "resources": {
+    "food": 13,
+    "wood": 13,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 37-38 to @wood@. Build a @blacksmith@, Keshik from both @stable@s, keep the Men-at-Arms coming. Fight inside the Kurultai aura. @pasture@ when @food@ runs out."
+   ]
+  }
+ ]
+}
