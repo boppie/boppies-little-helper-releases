@@ -1,0 +1,389 @@
+{
+ "name": "French 2 Town Center Boom (School of Cavalry)",
+ "civilization": "French",
+ "author": "Boppie",
+ "source": "Boppie - based on Beastyqt's French 2 TC Masterclass III (July 2026), as written up on aoe4guides by Moeshken (CPwvVGI3cmJaLs1PPtTR); our own words, checked against top-ladder French 2 TC games (aoe4world: 41-44 villagers made by 10:00)",
+ "season": "Season 13 / Update 17.0",
+ "strategy": "Boom",
+ "description": "Based on Beastyqt's 2 TC Masterclass. School of Cavalry Feudal with only 2 builders at 2:31 while 7 villagers mine stone; the 2nd town center goes down at 4:50 and the 8 builders become gold miners. Royal Knights from 6:20 to harass, a mill at the deer when the sheep run out, Castle with the Royal Institute or Guild Hall around 11:00.",
+ "recommended": {
+  "rank": 2,
+  "checked": "2026-11-03",
+  "patch": "12182",
+  "basis": "aoe4guides FRE CPwvVGI3cmJaLs1PPtTR (numbers) + aoe4world top-ladder French 2 TC games (3 of 22)"
+ },
+ "build_order": [
+  {
+   "villager_count": 6,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:00",
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "All 6 @villager@ to @sheep@. @scout@: bring 2 @sheep@ home, then find more."
+   ]
+  },
+  {
+   "villager_count": 7,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:19",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 7 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 8,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:36",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 8 builds a @house@, then a @mining camp@ at @gold@, then mines @gold@."
+   ]
+  },
+  {
+   "villager_count": 11,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:29",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 9-11 to @gold@: 4 on @gold@."
+   ]
+  },
+  {
+   "villager_count": 12,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:46",
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 12 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 13,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:04",
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@villager@ 13 to @sheep@. At 200 @gold@: the 4 @gold@ @villager@ build a @lumber camp@, then chop @wood@."
+   ]
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:22",
+   "resources": {
+    "food": 10,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 14 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:31",
+   "resources": {
+    "food": 8,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "2 @sheep@ @villager@ build the School of Cavalry (400 @food@, 200 @gold@), forward toward the enemy."
+   ],
+   "label": "Advancing to Feudal"
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:33",
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 6
+   },
+   "notes": [
+    "4 more @sheep@ @villager@ build a @mining camp@ at @stone@, then mine @stone@. Rally on @wood@."
+   ]
+  },
+  {
+   "villager_count": 17,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:14",
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 4,
+    "builder": 2
+   },
+   "notes": [
+    "@villager@ 15-17 to @wood@: 7 on @wood@, 4 on @stone@. The first one builds a @house@ on the way."
+   ]
+  },
+  {
+   "villager_count": 20,
+   "population_count": -1,
+   "age": 1,
+   "time": "4:10",
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 7,
+    "builder": 2
+   },
+   "notes": [
+    "@villager@ 18-20 to @stone@: 7 on @stone@. Rally on @sheep@."
+   ]
+  },
+  {
+   "villager_count": 21,
+   "population_count": -1,
+   "age": 1,
+   "time": "4:28",
+   "resources": {
+    "food": 5,
+    "wood": 7,
+    "gold": 0,
+    "stone": 7,
+    "builder": 2
+   },
+   "notes": [
+    "@villager@ 21 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 22,
+   "population_count": -1,
+   "age": 1,
+   "time": "4:50",
+   "resources": {
+    "food": 6,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "@villager@ 22 to @sheep@. 7 @stone@ + 1 @wood@ @villager@ build the 2nd town center (400 @wood@, 300 @stone@)."
+   ]
+  },
+  {
+   "villager_count": 22,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:52",
+   "resources": {
+    "food": 8,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "FEUDAL: the 2 School of Cavalry builders back to @sheep@."
+   ],
+   "label": "Feudal"
+  },
+  {
+   "villager_count": 24,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:24",
+   "resources": {
+    "food": 10,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "@villager@ 23-24 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 25,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:45",
+   "resources": {
+    "food": 11,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "2nd town center done: the 8 builders build a @mining camp@ at @gold@ and mine it. @villager@ 25 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 29,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:21",
+   "resources": {
+    "food": 15,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 26-29 to @sheep@. @royal knight@ nonstop from the School of Cavalry."
+   ]
+  },
+  {
+   "villager_count": 33,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:56",
+   "resources": {
+    "food": 19,
+    "wood": 4,
+    "gold": 8,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@villager@ 30-33 to @food@. 1 @wood@ @villager@ builds a @blacksmith@, 1 a @house@."
+   ]
+  },
+  {
+   "villager_count": 37,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:30",
+   "resources": {
+    "food": 23,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 34-37 to @food@; the 2 builders back to @wood@. When the @sheep@ run out: a @mill@ at the @deer@. Harass with @royal knight@."
+   ]
+  },
+  {
+   "villager_count": 41,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:06",
+   "resources": {
+    "food": 23,
+    "wood": 6,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 38-41 to @gold@. Research Iron Undermesh, @wheelbarrow@ and Specialized Pick."
+   ]
+  },
+  {
+   "villager_count": 49,
+   "population_count": -1,
+   "age": 2,
+   "time": "9:30",
+   "resources": {
+    "food": 27,
+    "wood": 10,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 42-49: 4 to @food@ (farms by the @mill@), 4 to @wood@. A @house@ every 10 pop."
+   ]
+  },
+  {
+   "villager_count": 58,
+   "population_count": -1,
+   "age": 2,
+   "time": "11:00",
+   "resources": {
+    "food": 31,
+    "wood": 11,
+    "gold": 4,
+    "stone": 0,
+    "builder": 12
+   },
+   "notes": [
+    "@villager@ 50-58 to @food@ and @wood@. 12 @gold@ @villager@ build the Royal Institute or the Guild Hall (1200 @food@, 600 @gold@)."
+   ],
+   "label": "Advancing to Castle"
+  },
+  {
+   "villager_count": 66,
+   "population_count": -1,
+   "age": 3,
+   "time": "12:10",
+   "resources": {
+    "food": 33,
+    "wood": 13,
+    "gold": 20,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "CASTLE: the 12 builders back to @gold@, @villager@ 59-66 to @gold@ and @wood@. Upgrade @royal knight@."
+   ],
+   "label": "Castle"
+  }
+ ]
+}
