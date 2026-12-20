@@ -1,0 +1,373 @@
+{
+ "name": "Knights Templar 3 Town Center Boom",
+ "civilization": "Knights Templar",
+ "author": "Boppie",
+ "source": "Boppie - from top-ladder Templar games (aoe4world, 2,235-2,504 rating, Oct-Nov 2026): 14 of 24 built a 2nd TC at 5:00-5:50; the greediest went 3 TCs (5:36, 6:47) with 45 villagers made by 10:00; Castle 9:53-11:28",
+ "season": "Season 13 / Update 17.0",
+ "strategy": "Boom",
+ "description": "The greedy Templar boom: Knights Hospitaller Feudal at 4:00, 2nd town center 5:10, 3rd at 7:20 off stone, Safe Passage after it, Castle around 10:45 with about 59 villagers. Weaker to early pressure than the 2 TC build - make spearmen from the barracks if he comes.",
+ "recommended": {
+  "rank": 1,
+  "checked": "2026-11-02",
+  "basis": "aoe4world top-ladder Templar games (24) + the 2 TC build's first 5 minutes",
+  "patch": "12182"
+ },
+ "build_order": [
+  {
+   "villager_count": 6,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:00",
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "All 6 @villager@ to @sheep@. @scout@: bring 2 @sheep@ home, then find the enemy and the @deer@."
+   ]
+  },
+  {
+   "villager_count": 7,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:20",
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 7 builds a @house@, then a @mining camp@ at @gold@, then mines @gold@."
+   ]
+  },
+  {
+   "villager_count": 8,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:40",
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 2,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 8 to @gold@: 2 on @gold@."
+   ]
+  },
+  {
+   "villager_count": 12,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:00",
+   "resources": {
+    "food": 6,
+    "wood": 4,
+    "gold": 2,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 9-12 to @wood@. Templars have no @lumber camp@: they drop @wood@ off by themselves."
+   ]
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:40",
+   "resources": {
+    "food": 8,
+    "wood": 4,
+    "gold": 2,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 13-14 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:45",
+   "resources": {
+    "food": 8,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "The 2 @gold@ @villager@ build a @mining camp@ at @stone@, then mine @stone@."
+   ]
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:00",
+   "resources": {
+    "food": 9,
+    "wood": 4,
+    "gold": 0,
+    "stone": 2,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 15 to @sheep@. Then research Knights Hospitaller at the town center (400 @food@, 200 @gold@): Feudal in 60 s, no @villager@ meanwhile."
+   ],
+   "label": "Advancing to Feudal"
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:05",
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 0,
+    "stone": 7,
+    "builder": 0
+   },
+   "notes": [
+    "5 @sheep@ @villager@ to @stone@: 7 on @stone@."
+   ]
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:10",
+   "resources": {
+    "food": 3,
+    "wood": 5,
+    "gold": 0,
+    "stone": 7,
+    "builder": 0
+   },
+   "notes": [
+    "1 more @sheep@ @villager@ to @wood@: 5 on @wood@, 3 stay on @food@."
+   ]
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:00",
+   "resources": {
+    "food": 3,
+    "wood": 5,
+    "gold": 0,
+    "stone": 7,
+    "builder": 0
+   },
+   "notes": [
+    "FEUDAL (Knights Hospitaller). @villager@ again, new ones to @food@. Save 400 @wood@ + 300 @stone@ for the 2nd town center."
+   ],
+   "label": "Feudal"
+  },
+  {
+   "villager_count": 16,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:20",
+   "resources": {
+    "food": 4,
+    "wood": 5,
+    "gold": 0,
+    "stone": 7,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 16 to @food@ (@deer@ or @berries@)."
+   ]
+  },
+  {
+   "villager_count": 16,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:30",
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "7 @stone@ + 1 @wood@ @villager@ build the 2nd town center by @deer@, away from the first (400 @wood@, 300 @stone@)."
+   ]
+  },
+  {
+   "villager_count": 18,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:00",
+   "resources": {
+    "food": 6,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 9
+   },
+   "notes": [
+    "@villager@ 17-18 to @food@. 1 @wood@ @villager@ builds a @house@."
+   ]
+  },
+  {
+   "villager_count": 18,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:10",
+   "resources": {
+    "food": 6,
+    "wood": 8,
+    "gold": 0,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "2nd TC done: 4 builders back to @stone@ (for the 3rd town center), 4 + the house builder to @wood@. Both town centers make @villager@."
+   ]
+  },
+  {
+   "villager_count": 21,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:40",
+   "resources": {
+    "food": 9,
+    "wood": 8,
+    "gold": 0,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 19-21 to @food@."
+   ]
+  },
+  {
+   "villager_count": 25,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:20",
+   "resources": {
+    "food": 9,
+    "wood": 10,
+    "gold": 0,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 22-25: 2 to @stone@, 2 to @wood@. A @house@ every 10 pop."
+   ]
+  },
+  {
+   "villager_count": 27,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:50",
+   "resources": {
+    "food": 11,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "@villager@ 26-27 to @food@. 6 @stone@ + 2 @wood@ @villager@ build the 3rd town center (400 @wood@, 300 @stone@)."
+   ]
+  },
+  {
+   "villager_count": 30,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:20",
+   "resources": {
+    "food": 18,
+    "wood": 12,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "3rd TC done: 4 builders to @food@, 4 to @wood@. @villager@ 28-30 to @food@. Three town centers make @villager@ now."
+   ]
+  },
+  {
+   "villager_count": 36,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:00",
+   "resources": {
+    "food": 20,
+    "wood": 14,
+    "gold": 2,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 31-36: 2 to @food@, 2 to @gold@, 2 to @wood@. Research Safe Passage at a town center: @pilgrim@ bring @gold@."
+   ]
+  },
+  {
+   "villager_count": 45,
+   "population_count": -1,
+   "age": 2,
+   "time": "9:00",
+   "resources": {
+    "food": 24,
+    "wood": 13,
+    "gold": 7,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 37-45: @food@, @wood@, @gold@ in turn. 1 @wood@ @villager@ builds a @barracks@: Hospitaller Knights + @spearman@."
+   ]
+  },
+  {
+   "villager_count": 54,
+   "population_count": -1,
+   "age": 2,
+   "time": "10:00",
+   "resources": {
+    "food": 27,
+    "wood": 15,
+    "gold": 12,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "At 54 @villager@: research a Castle Commanderie at a town center (1200 @food@, 600 @gold@): Kingdom of Castile or the Angevin Empire."
+   ],
+   "label": "Advancing to Castle"
+  },
+  {
+   "villager_count": 59,
+   "population_count": -1,
+   "age": 3,
+   "time": "10:45",
+   "resources": {
+    "food": 29,
+    "wood": 16,
+    "gold": 14,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "CASTLE: three town centers keep making @villager@, new ones to @gold@ and @food@."
+   ],
+   "label": "Castle"
+  }
+ ]
+}
