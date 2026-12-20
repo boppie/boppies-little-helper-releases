@@ -1,0 +1,79 @@
+{
+ "version": 6,
+ "updated": "2026-12-20",
+ "patch": "12465",
+ "builds": [
+  {
+   "file": "rec_ABB_3_4_tc_boom.json",
+   "civ": "ABB",
+   "name": "Abbasid 3-4 Town Center Boom (Economic Wing)",
+   "rank": 1,
+   "checked": "2026-11-02",
+   "patch": "12182",
+   "sha256": "41589aff2e3ae079f5e57663c4af57cb5f541c0c0489c489e801145454d33c83"
+  },
+  {
+   "file": "rec_ENG_longbow_rush.json",
+   "civ": "ENG",
+   "name": "English Longbow Rush (Council Hall)",
+   "rank": 1,
+   "checked": "2026-11-02",
+   "patch": "12182",
+   "sha256": "f5a9ce4edcd0bcda4443a64734aa4e2fb44da19c028f25fe6c0346c13f456b04"
+  },
+  {
+   "file": "rec_FRE_2tc_boom.json",
+   "civ": "FRE",
+   "name": "French 2 Town Center Boom (School of Cavalry)",
+   "rank": 2,
+   "checked": "2026-11-03",
+   "patch": "12182",
+   "sha256": "66c4eefe0798cc84622656d0d75d37625c85aa82ebd43606af3dfe4f20b39669"
+  },
+  {
+   "file": "rec_GOH_khan_torguud_aggression.json",
+   "civ": "GOH",
+   "name": "Golden Horde Khan + Torguud Feudal Aggression",
+   "rank": 1,
+   "checked": "2026-11-02",
+   "patch": "12182",
+   "sha256": "4ffbf09fd6d969e2ac8dbc2857de4093ed716fe6c2d356f4c2819c7905df47c3"
+  },
+  {
+   "file": "rec_KTE_3tc_boom.json",
+   "civ": "KTE",
+   "name": "Knights Templar 3 Town Center Boom",
+   "rank": 1,
+   "checked": "2026-11-02",
+   "patch": "12182",
+   "sha256": "b42ab56ecdb9b0538f03cd022ec6eb9ef2fbf58abf72e657e99535c37effe283"
+  },
+  {
+   "file": "rec_KTE_fast_2nd_tc.json",
+   "civ": "KTE",
+   "name": "Knights Templar Fast 2nd Town Center",
+   "rank": 2,
+   "checked": "2026-11-02",
+   "patch": "12182",
+   "sha256": "997813cfd3fb8f99db2f762cabf822156f3e5e168273242b6221cf137a03751f"
+  },
+  {
+   "file": "French_Knight_Rush.json",
+   "civ": "FRE",
+   "name": "French Knight Rush (Feudal Royal Knights)",
+   "rank": 1,
+   "checked": "2026-11-03",
+   "patch": "12182",
+   "builtin": true
+  },
+  {
+   "file": "rec_MON_horsemen_fast_kurultai.json",
+   "civ": "MON",
+   "name": "Mongols Horsemen into Fast Kurultai",
+   "rank": 1,
+   "checked": "2026-12-20",
+   "patch": "12465",
+   "sha256": "0e2bd01e45204167cdffe1596bba0976ec0d13957d7cd7fda9933bf38ed79c35"
+  }
+ ]
+}
