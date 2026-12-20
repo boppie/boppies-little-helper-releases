@@ -1,0 +1,421 @@
+{
+ "name": "Abbasid 3-4 Town Center Boom (Economic Wing)",
+ "civilization": "Abbasid Dynasty",
+ "author": "Boppie",
+ "source": "Boppie - from top-ladder Abbasid games (aoe4world, 2,160-2,500 rating, Oct-Nov 2026): Feudal 4:00, 2nd TC ~5:30, 3rd ~7:00, 4th 8:00-9:20, 51-56 villagers made by 10:00",
+ "season": "Season 13 / Update 17.0",
+ "strategy": "Boom",
+ "description": "Feudal with the Economic Wing at 4:00, Fresh Foodstuffs + Fertile Crescent, then a Town Center every ~1:30 off stone: 3 TCs by 7:15, a 4th at 8:00 if it's safe. Castle with the Culture Wing around 11:40 with about 80 villagers. Weak to early pressure - skip the 4th TC and make units if he attacks.",
+ "recommended": {
+  "rank": 1,
+  "checked": "2026-11-02",
+  "patch": "12182",
+  "basis": "aoe4world top-ladder Abbasid games (20, 7 of them 3-4 TC) + civ_facts openings"
+ },
+ "build_order": [
+  {
+   "villager_count": 6,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:00",
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 @villager@ to @sheep@. 1 builds a @mill@ at the @berries@, then picks @berries@. @scout@: bring @sheep@ home."
+   ]
+  },
+  {
+   "villager_count": 8,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:40",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 7-8 to @sheep@. 1 @sheep@ @villager@ builds a @mining camp@ at @gold@, then mines @gold@."
+   ]
+  },
+  {
+   "villager_count": 10,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:20",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 9-10 to @gold@: 3 on @gold@."
+   ]
+  },
+  {
+   "villager_count": 11,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:40",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 11 builds a @house@, then the House of Wisdom, then chops @wood@."
+   ]
+  },
+  {
+   "villager_count": 13,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:20",
+   "resources": {
+    "food": 8,
+    "wood": 2,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 12 to @food@, 13 to @wood@. Research the Economic Wing at the House of Wisdom (400 @food@, 200 @gold@): Feudal in 100 s."
+   ],
+   "label": "Advancing to Feudal"
+  },
+  {
+   "villager_count": 13,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:25",
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "4 @sheep@ @villager@ to @wood@: 6 on @wood@, 4 on @food@."
+   ]
+  },
+  {
+   "villager_count": 15,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:00",
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "2 new @villager@ build a @mining camp@ at @stone@, then mine @stone@."
+   ]
+  },
+  {
+   "villager_count": 16,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:20",
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 3,
+    "stone": 3,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 16 to @stone@: 3 on @stone@."
+   ]
+  },
+  {
+   "villager_count": 16,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:30",
+   "resources": {
+    "food": 4,
+    "wood": 5,
+    "gold": 3,
+    "stone": 3,
+    "builder": 1
+   },
+   "notes": [
+    "1 @wood@ @villager@ builds a @lumber camp@ at the trees, then a @house@, then chops again."
+   ]
+  },
+  {
+   "villager_count": 17,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:40",
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 3,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 17 to @stone@: 4 on @stone@."
+   ]
+  },
+  {
+   "villager_count": 18,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:00",
+   "resources": {
+    "food": 5,
+    "wood": 6,
+    "gold": 3,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "FEUDAL (Economic Wing). @villager@ 18 to @food@. Research Fresh Foodstuffs at the @mill@: @villager@ cost 30 @food@."
+   ],
+   "label": "Feudal"
+  },
+  {
+   "villager_count": 19,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:20",
+   "resources": {
+    "food": 5,
+    "wood": 6,
+    "gold": 3,
+    "stone": 5,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 19 to @stone@. Research Fertile Crescent at the House of Wisdom: cheaper economy buildings and @house@."
+   ]
+  },
+  {
+   "villager_count": 19,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:25",
+   "resources": {
+    "food": 5,
+    "wood": 6,
+    "gold": 0,
+    "stone": 8,
+    "builder": 0
+   },
+   "notes": [
+    "The 3 @gold@ @villager@ to @stone@: 8 on @stone@."
+   ]
+  },
+  {
+   "villager_count": 20,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:40",
+   "resources": {
+    "food": 6,
+    "wood": 6,
+    "gold": 0,
+    "stone": 8,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 20 to @food@."
+   ]
+  },
+  {
+   "villager_count": 20,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:00",
+   "resources": {
+    "food": 6,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "8 @stone@ + 2 @wood@ @villager@ build the 2nd Town Center by @sheep@ or @deer@ (400 @wood@, 300 @stone@)."
+   ]
+  },
+  {
+   "villager_count": 22,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:30",
+   "resources": {
+    "food": 8,
+    "wood": 8,
+    "gold": 0,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "2nd TC done: 6 builders back to @stone@, 4 to @wood@. Both town centers make @villager@, new ones to @food@."
+   ]
+  },
+  {
+   "villager_count": 25,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:30",
+   "resources": {
+    "food": 10,
+    "wood": 9,
+    "gold": 0,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 23-25: 2 to @food@, 1 to @wood@. A @house@ every 10 pop."
+   ]
+  },
+  {
+   "villager_count": 26,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:45",
+   "resources": {
+    "food": 11,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "@villager@ 26 to @food@. 6 @stone@ + 4 @wood@ @villager@ build the 3rd Town Center (400 @wood@, 300 @stone@)."
+   ]
+  },
+  {
+   "villager_count": 29,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:15",
+   "resources": {
+    "food": 14,
+    "wood": 9,
+    "gold": 0,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "3rd TC done: 6 builders back to @stone@, 4 to @wood@. @villager@ 27-29 to @food@: farms by the @mill@ when @sheep@ run out."
+   ]
+  },
+  {
+   "villager_count": 33,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:40",
+   "resources": {
+    "food": 16,
+    "wood": 9,
+    "gold": 2,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 30-33: 2 to @food@, 2 to @gold@."
+   ]
+  },
+  {
+   "villager_count": 37,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:00",
+   "resources": {
+    "food": 18,
+    "wood": 11,
+    "gold": 2,
+    "stone": 6,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 34-37: 2 to @food@, 2 to @wood@."
+   ]
+  },
+  {
+   "villager_count": 37,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:05",
+   "resources": {
+    "food": 18,
+    "wood": 7,
+    "gold": 2,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "Safe? 6 @stone@ + 4 @wood@ @villager@ build the 4th Town Center. Attacked? Skip it: @spearman@ + @archer@ from the @wood@."
+   ]
+  },
+  {
+   "villager_count": 44,
+   "population_count": -1,
+   "age": 2,
+   "time": "8:40",
+   "resources": {
+    "food": 22,
+    "wood": 12,
+    "gold": 8,
+    "stone": 2,
+    "builder": 0
+   },
+   "notes": [
+    "4th TC done: 6 builders to @gold@, 4 to @wood@. @villager@ 38-44: 4 to @food@, 1 to @wood@, 2 to @stone@."
+   ]
+  },
+  {
+   "villager_count": 58,
+   "population_count": -1,
+   "age": 2,
+   "time": "10:00",
+   "resources": {
+    "food": 28,
+    "wood": 13,
+    "gold": 13,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 45-58: @food@, @wood@, @gold@ in turn. At 1200 @food@ + 600 @gold@: research the Culture Wing at the House of Wisdom (Castle in 100 s)."
+   ],
+   "label": "Advancing to Castle"
+  },
+  {
+   "villager_count": 78,
+   "population_count": -1,
+   "age": 3,
+   "time": "11:40",
+   "resources": {
+    "food": 38,
+    "wood": 18,
+    "gold": 18,
+    "stone": 4,
+    "builder": 0
+   },
+   "notes": [
+    "CASTLE (Culture Wing). Make @villager@ from all town centers up to 100, then the Military Wing."
+   ],
+   "label": "Castle"
+  }
+ ]
+}
