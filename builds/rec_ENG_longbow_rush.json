@@ -1,0 +1,243 @@
+{
+ "name": "English Longbow Rush (Council Hall)",
+ "civilization": "English",
+ "author": "Boppie",
+ "source": "Boppie - from top-ladder English games (aoe4world, 2,200-2,300 rating, Oct 2026): Council Hall Feudal ~4:00, Barracks ~3:50",
+ "season": "Season 13 / Update 17.0",
+ "strategy": "Rush",
+ "description": "Council Hall into Feudal at 4:00, longbows nonstop with 2 spearmen, attack at 5:00 while the economy keeps growing. Castle with 1200 food + 600 gold around 10:00.",
+ "recommended": {
+  "rank": 1,
+  "checked": "2026-11-02",
+  "basis": "aoe4world top-ladder games + aoe4guides ENG (3j9fiuhUJIXVPvYmjHnP, oyUm3JIGLMqp2rxP34Qi, reinDv5vkVX6KUny571E)",
+  "patch": "12182"
+ },
+ "build_order": [
+  {
+   "villager_count": 6,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:00",
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "All 6 @villager@ to @sheep@. @scout@: bring 2 @sheep@ home, then scout the enemy base."
+   ]
+  },
+  {
+   "villager_count": 7,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:20",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 7 to @sheep@."
+   ]
+  },
+  {
+   "villager_count": 8,
+   "population_count": -1,
+   "age": 1,
+   "time": "0:40",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@villager@ 8 builds a @mining camp@ at @gold@, then a @house@, then mines @gold@."
+   ]
+  },
+  {
+   "villager_count": 10,
+   "population_count": -1,
+   "age": 1,
+   "time": "1:20",
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 9-10 to @gold@: 3 on @gold@."
+   ]
+  },
+  {
+   "villager_count": 12,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:00",
+   "resources": {
+    "food": 7,
+    "wood": 2,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 11 builds a @lumber camp@ at the nearest @wood@, then chops; 12 to @wood@."
+   ]
+  },
+  {
+   "villager_count": 12,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:20",
+   "resources": {
+    "food": 3,
+    "wood": 2,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "4 @sheep@ @villager@ build the Council Hall (400 @food@, 200 @gold@): Feudal, and it trains @longbowman@ fast."
+   ],
+   "label": "Advancing to Feudal"
+  },
+  {
+   "villager_count": 14,
+   "population_count": -1,
+   "age": 1,
+   "time": "2:40",
+   "resources": {
+    "food": 3,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@villager@ 13-14 to @wood@. The first one builds a @house@ on the way."
+   ]
+  },
+  {
+   "villager_count": 16,
+   "population_count": -1,
+   "age": 1,
+   "time": "3:20",
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "@villager@ 15 to @sheep@. @villager@ 16 builds a @barracks@ next to the Council Hall."
+   ]
+  },
+  {
+   "villager_count": 18,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:00",
+   "resources": {
+    "food": 8,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "FEUDAL: Council Hall makes @longbowman@ nonstop, @barracks@ 2 @spearman@. 17-18 and 2 builders to @food@, 3 to @wood@."
+   ],
+   "label": "Feudal"
+  },
+  {
+   "villager_count": 19,
+   "population_count": -1,
+   "age": 2,
+   "time": "4:20",
+   "resources": {
+    "food": 9,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 19 to @food@. A @wood@ @villager@ builds a @house@ every minute now (army uses pop)."
+   ]
+  },
+  {
+   "villager_count": 21,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:00",
+   "resources": {
+    "food": 9,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 20-21 to @wood@. Move out with 5 @longbowman@ + 2 @spearman@: hit the enemy @gold@ or @wood@ line."
+   ]
+  },
+  {
+   "villager_count": 23,
+   "population_count": -1,
+   "age": 2,
+   "time": "5:40",
+   "resources": {
+    "food": 11,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 22-23 to @food@. When the @sheep@ run out: a @mill@ at @berries@ and farms (English farms are cheap)."
+   ]
+  },
+  {
+   "villager_count": 25,
+   "population_count": -1,
+   "age": 2,
+   "time": "6:20",
+   "resources": {
+    "food": 11,
+    "wood": 9,
+    "gold": 5,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 24-25 to @gold@. Keep @longbowman@ nonstop; add a @blacksmith@ for +1 ranged."
+   ]
+  },
+  {
+   "villager_count": 27,
+   "population_count": -1,
+   "age": 2,
+   "time": "7:00",
+   "resources": {
+    "food": 13,
+    "wood": 9,
+    "gold": 5,
+    "stone": 0,
+    "builder": 0
+   },
+   "notes": [
+    "@villager@ 26-27 to @food@ (farms). Keep @longbowman@ nonstop and a @house@ every 10 pop."
+   ]
+  }
+ ]
+}
